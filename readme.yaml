@@ -1,0 +1,17 @@
+Text Preprocessing Pipeline
+
+What This Does
+This Python script takes text and cleans it in four steps:
+1. Converts all letters to lowercase
+2. Removes punctuation marks
+3. Splits the text into individual words (tokens)
+4. Removes common words like "the", "a", "is" (stopwords)
+
+How to Use
+1. Install NLTK: pip install nltk
+2. Run the script: python text_preprocessing.py
+3. Enter your text when prompted
+4. See the cleaned output
+
+Why This Matters
+Cleaning text this way helps machine learning models focus on meaningful words instead of noise.
